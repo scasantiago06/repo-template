@@ -1,0 +1,18 @@
+name: ci
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      # - uses: actions/checkout@SHA-COMPLETO-DE-40-CARACTERES # v4.x.x
+      #   with:
+      #     persist-credentials: false
+      - run: echo Reemplaza este paso por el build y los tests del proyecto
