@@ -4,8 +4,8 @@ set -euo pipefail
 REPO=${1:?Uso: bash scripts/apply-settings.sh OWNER/REPO}
 
 echo '1/5 Métodos de merge y limpieza de ramas'
-gh repo edit $REPO --enable-squash-merge --enable-merge-commit=false --enable-rebase-merge=false --delete-branch-on-merge
-
+gh repo edit $REPO --enable-squash-merge --enable-merge-commit --enable-rebase-merge=false --delete-branch-on-merge
+                   
 echo '2/5 Alertas y actualizaciones de seguridad de Dependabot'
 gh api --method PUT repos/$REPO/vulnerability-alerts
 gh api --method PUT repos/$REPO/automated-security-fixes
