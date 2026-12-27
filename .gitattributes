@@ -1,0 +1,16 @@
+* text=auto
+
+# Scripts de shell siempre con LF, incluso en Windows
+*.sh text eol=lf
+
+# Archivos de Windows siempre con CRLF
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Marcar como binarios
+*.png binary
+*.pdf binary
+
+# Excluir del conteo de lenguajes de GitHub
+docs/* linguist-documentation
+dist/* linguist-generated
