@@ -1,78 +1,75 @@
-**(BORRADOR)**
 # Nombre del proyecto
 
-Aplicación web para organizar tareas en tableros tipo kanban, con arrastrar y soltar y guardado automático.
+Breve descripción del proyecto, su propósito y las funcionalidades principales.
 
-![Captura de TaskFlow](docs/captura.png)
+## Vista previa
 
-**Demo en vivo:** https://tu-usuario.github.io/taskflow
+![Vista previa del proyecto](docs/captura.png)
+
+**Demo:** [Ver proyecto](URL_DE_LA_DEMO)
 
 ## Características
 
-- Tableros con columnas personalizables
-- Arrastrar y soltar tareas entre columnas
-- Guardado automático en el navegador
-- Diseño adaptable a móvil
+- Característica principal 1
+- Característica principal 2
+- Característica principal 3
 
-## Stack tecnológico
+## Tecnologías utilizadas
 
-- **Frontend:** HTML, CSS y JavaScript (Vite)
-- **Backend:** Node.js con Express
-- **Base de datos:** SQLite
+- Tecnología 1
+- Tecnología 2
+- Tecnología 3
 
 ## Requisitos previos
 
-- Node.js 20 o superior
-- npm 10 o superior
+Enumera las herramientas y dependencias necesarias para ejecutar el proyecto.
 
 ## Instalación y ejecución
 
-```bash
-git clone git@github.com:tu-usuario/taskflow.git
-cd taskflow
-npm install
-cp .env.example .env
-npm run dev
-```
-
-La aplicación queda disponible en http://localhost:5173.
+1. Clona el repositorio.
+2. Accede al directorio del proyecto.
+3. Instala las dependencias necesarias.
+4. Configura el entorno, si corresponde.
+5. Ejecuta el proyecto.
 
 ## Configuración de pre-commit
-Después de clonar: `pip install pre-commit` && `pre-commit install`, .pre-commit-config.yaml ya está incluido
+
+Este repositorio incluye un archivo `.pre-commit-config.yaml` con la configuración de los hooks de pre-commit.
+
+Después de clonar el repositorio, instala y configura pre-commit:
+
+```bash
+pip install pre-commit
+pre-commit install
+```
 
 ## Variables de entorno
 
-Copia `.env.example` a `.env` y completa los valores:
+Si el proyecto utiliza variables de entorno, copia `.env.example` a `.env` y configura los valores necesarios.
 
 | Variable | Descripción |
 |---|---|
-| `PORT` | Puerto del servidor (por defecto 3000) |
-| `DATABASE_URL` | Ruta de la base de datos SQLite |
+| `VARIABLE_1` | Descripción de la variable |
+| `VARIABLE_2` | Descripción de la variable |
 
 ## Scripts disponibles
 
-| Comando | Qué hace |
+| Comando | Descripción |
 |---|---|
-| `npm run dev` | Inicia el entorno de desarrollo |
-| `npm run build` | Genera la versión de producción |
-| `npm test` | Ejecuta las pruebas |
+| `comando_1` | Descripción del comando |
+| `comando_2` | Descripción del comando |
 
 ## Estructura del proyecto
 
-```text
-taskflow/
-├── src/        Código fuente
-├── public/     Archivos estáticos
-└── docs/       Capturas y documentación
-```
+Describe la organización de los directorios y archivos principales del proyecto.
 
 ## Estado y roadmap
 
-Estado: en desarrollo activo.
+**Estado:** Estado actual del proyecto.
 
-- [x] Tablero básico
-- [ ] Autenticación de usuarios
-- [ ] Modo oscuro
+- [x] Funcionalidad implementada
+- [ ] Funcionalidad pendiente
+- [ ] Mejora planificada
 
 ## Contribuir
 
@@ -84,4 +81,4 @@ Distribuido bajo la licencia MIT. Ver [LICENSE](LICENSE).
 
 ## Autor
 
-Santiago · [GitHub](https://github.com/scasantiago06)
+Nombre · [GitHub](https://github.com/username)
